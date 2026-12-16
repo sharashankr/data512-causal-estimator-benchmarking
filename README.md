@@ -2,7 +2,38 @@
 
 Sharath Chandra Shankar · DATA 512 · Autumn 2026
 
-[Final presentation (PDF)](docs/presentation.pdf) · [Real-data estimates (CSV)](results/table5_reproduction.csv) · [Monte Carlo results (CSV)](results/mc_combined_summary.csv)
+[Final report (Jupyter)](final_project_report.ipynb) · [Final report (PDF)](docs/final_project_report.pdf) · [Final presentation (PDF)](docs/presentation.pdf) · [Real-data estimates (CSV)](results/table5_reproduction.csv) · [Monte Carlo results (CSV)](results/mc_combined_summary.csv)
+
+## Abstract
+
+This study compares 13 estimators of the average treatment effect on the treated using the
+Lalonde–Dehejia–Wahba job-training data and WGAN-generated populations. The experimental
+earnings gap was about $1,794, while unadjusted CPS and PSID comparisons yielded losses of
+about $8,500 and $15,200. Monte Carlo rankings differed across designs and showed limited
+agreement with the published benchmark. In the PSID simulation, forest-based methods differed
+sharply in bias and interval width, illustrating why coverage needs to be interpreted alongside both.
+
+## Submission files and data use
+
+- [A4 preliminary proposal](docs/a4-proposal.pdf) and [A5 study plan](docs/a5-study-plan.pdf).
+  Their motivation, research questions, and planned methods are incorporated in the report.
+- [Input data](inputs/) contains the three LDW Feather files and 20,000 simulated rows per
+  design drawn from the generated populations with seed 512. The sample files support an
+  offline audit. The archived benchmark used the full million-row population per design.
+- [Results](results/) contains the real-data output and Monte Carlo draws and summaries.
+  The report includes the figures and their computation.
+
+The [Dehejia–Wahba dataset provider](https://users.nber.org/~rdehejia/nswdata2.html) distributes
+the historical NSW benchmark for attributable noncommercial use (CC BY-NC). Cite LaLonde (1986)
+and Dehejia and Wahba (1999, 2002) when using the data. Full citations are in the report.
+The exact analysis inputs come from the [authors' data release](https://github.com/gsbDBI/ds-wgan/tree/master/data/original_data).
+The [released weights](https://github.com/gsbDBI/ds-wgan/tree/master/trained_models),
+[WGAN software license](https://github.com/gsbDBI/ds-wgan/blob/master/LICENSE), and
+[WGAN API documentation](https://gsbdbi.github.io/ds-wgan/) come from the upstream project.
+
+Open the report in Jupyter from the repository root. Run all cells to regenerate the tables and
+chart from the included inputs and results. To run the full original fitting and simulation
+workflow from the notebook, start Jupyter with `RUN_FULL_PIPELINE=1` after installing the dependencies below.
 
 ## Research reproduction
 
