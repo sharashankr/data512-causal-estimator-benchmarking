@@ -240,17 +240,3 @@ for d, tab in zip(DESIGNS, [6, 7, 8]):
 md = "\n".join(out)
 (RESULTS_DIR / "readme_tables.md").write_text(md)
 print(md)
-
-# %% Cell 9: insert the generated tables into README.md, just above "## Critique"
-readme = HERE / "README.md"
-text = readme.read_text()
-tables = (RESULTS_DIR / "readme_tables.md").read_text()
-
-assert "## Critique" in text, "README draft not found: paste the draft and save first"
-assert "## Reproduced tables" not in text, "tables already inserted"   # stops a double insert if re-run
-
-section = "## Reproduced tables (ours vs paper)\n\n" + tables + "\n\n"
-readme.write_text(text.replace("## Critique", section + "## Critique", 1))
-print("Inserted", tables.count("### Table"), "tables into README.md")
-
-# %%

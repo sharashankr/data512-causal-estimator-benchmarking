@@ -1,4 +1,4 @@
-# Benchmarking Causal Estimators for Policy Evaluation in Economics
+# Benchmarking Causal Estimators for Economic Policy Evaluation
 
 Sharath Chandra Shankar · DATA 512 · Autumn 2026
 
@@ -109,7 +109,7 @@ estimators also ran for 500 replications. Flexible estimators use one cross-fitt
 
 Best three by RMSE (ties within ~±0.03 Monte Carlo error):
 
-| Design | Best | 
+| Design | Best |
 |---|---|
 | E | Outcome: linear 0.56, Residual balancing 0.56, Propensity: logit 0.57 |
 | CPS | Causal forest 0.49, NN: outcome 0.54, NN: DR 0.54 |
@@ -250,7 +250,7 @@ python 03_monte_carlo.py
 2. `02_wgan_population.py` downloads the pretrained weights and generates a one-million-unit
    synthetic population per design, including both potential outcomes.
 3. `03_monte_carlo.py` uses those populations to benchmark the estimators in `estimators.py`.
-   It overwrites the Monte Carlo output files in `results/`.
+   It refreshes the Monte Carlo output files and generated Markdown tables in `results/`.
 
 The inputs and generated populations are cached locally in `data/`. The first run needs access to
 GitHub. The full Monte Carlo run is CPU-intensive and can take an hour or longer, depending on hardware.
