@@ -1,0 +1,13 @@
+# Python 3.12
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+pyarrow==25.0.0
+requests==2.34.2
+torch==2.14.1
+cvxpy==1.9.3
+econml==0.17.0
+numba==0.68.0
+statsmodels==0.15.0
+wgan @ git+https://github.com/gsbDBI/ds-wgan.git@ee7fa679dfda852cdb04cef211f2370599e657b6
